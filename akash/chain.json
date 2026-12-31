@@ -32,7 +32,9 @@
   "codebase": {
     "git_repo": "https://github.com/akash-network/node/",
     "recommended_version": "v2.0.1",
-    "compatible_versions": ["v2.0.1"],
+    "compatible_versions": [
+      "v2.0.1"
+    ],
     "binaries": {
       "linux/amd64": "https://github.com/akash-network/node/releases/download/v2.0.1/akash_linux_amd64.zip",
       "linux/arm64": "https://github.com/akash-network/node/releases/download/v2.0.1/akash_linux_arm64.zip"
@@ -251,10 +253,6 @@
         "provider": "ecostake"
       },
       {
-        "address": "https://akash-rpc.kleomedes.network",
-        "provider": "Kleomedes"
-      },
-      {
         "address": "https://akash-mainnet-rpc.cosmonautstakes.com:443",
         "provider": "Cosmonaut Stakes"
       },
@@ -295,10 +293,6 @@
       {
         "address": "https://akash.c29r3.xyz:443/api",
         "provider": "c29r3"
-      },
-      {
-        "address": "https://akash-api.kleomedes.network",
-        "provider": "Kleomedes"
       },
       {
         "address": "https://akash-mainnet-rest.cosmonautstakes.com:443",
